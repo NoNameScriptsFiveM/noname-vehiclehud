@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- compass: always top centre of the screen while in a vehicle -->
+<div id="compass" class="hidden" data-style="flux">
+  <div class="tape"><div class="strip"></div><i class="caret"></i></div>
+  <div class="where">
+    <span class="street"></span>
+    <b class="dirbox"><span class="dir">N</span><small class="deg">0°</small></b>
+    <span class="right"><span class="zone"></span><em class="clock"></em></span>
+  </div>
+</div>
+
+<div id="hud" class="hidden" data-style="flux" data-layout="panel">
+  <div id="toast"><i></i><span></span></div>
+  <div id="body"></div>
+</div>
+
+<div id="studio" hidden>
+  <header>
+    <div>
+      <div class="kicker" data-i="kicker"></div>
+      <h1 data-i="title"></h1>
+    </div>
+    <button class="x" id="closeBtn" aria-label="close">✕</button>
+  </header>
+
+  <div class="cols">
+    <div class="col-l">
+      <section>
+        <h2 data-i="style"></h2>
+        <div class="styles" id="styles"></div>
+      </section>
+      <section>
+        <h2 data-i="color"></h2>
+        <div class="swatches" id="swatches"></div>
+        <input type="range" id="hue" min="0" max="360" step="1" class="hue">
+      </section>
+    </div>
+
+    <div class="col-r">
+      <section class="grid2">
+        <div>
+          <h2><span data-i="size"></span> <em id="scaleVal"></em></h2>
+          <input type="range" id="scale" min="0.6" max="1.5" step="0.01">
+        </div>
+        <div>
+          <h2><span data-i="opacity"></span> <em id="opacityVal"></em></h2>
+          <input type="range" id="opacity" min="0.3" max="1" step="0.01">
+        </div>
+      </section>
+      <section>
+        <h2 data-i="position"></h2>
+        <div class="posrow">
+          <div class="anchors" id="anchors"></div>
+          <p class="hint" data-i="drag"></p>
+        </div>
+      </section>
+      <section>
+        <h2 data-i="info"></h2>
+        <div class="tgrid">
+          <label class="tg"><input type="checkbox" data-t="compass"><i></i><span data-i="compass"></span></label>
+          <label class="tg"><input type="checkbox" data-t="street"><i></i><span data-i="street"></span></label>
+          <label class="tg"><input type="checkbox" data-t="clock"><i></i><span data-i="clock"></span></label>
+          <label class="tg"><input type="checkbox" data-t="streaks"><i></i><span data-i="streaks"></span></label>
+          <label class="tg"><input type="checkbox" data-t="shift"><i></i><span data-i="shift"></span></label>
+          <label class="tg"><input type="checkbox" data-t="sound"><i></i><span data-i="sound"></span></label>
+        </div>
+      </section>
+      <section>
+        <h2 data-i="options"></h2>
+        <div class="optrow">
+          <div class="seg" id="units"><button data-v="kmh">KM/H</button><button data-v="mph">MPH</button></div>
+          <div class="seg" id="lang"><button data-v="en">EN</button><button data-v="fr">FR</button></div>
+        </div>
+        <label class="tg"><input type="checkbox" data-t="enabled"><i></i><span data-i="enabled"></span></label>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <span class="keyinfo"><span data-i="beltkey"></span> <kbd id="keyBelt">B</kbd> <span class="sep"></span> <span data-i="cruisekey"></span> <kbd id="keyCruise">J</kbd></span>
+    <button class="ghost" id="resetBtn" data-i="reset"></button>
+    <button class="primary" id="doneBtn" data-i="done"></button>
+  </footer>
+</div>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
