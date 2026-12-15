@@ -34,7 +34,7 @@ Seatbelt · speed limiter · compass with street names · ESX, QBCore, Qbox & St
 
 ## 📦 Installation
 
-1. Download this repository (**Code → Download ZIP**), extract it and **rename the folder to `noname_vehiclehud`** (the exports use this name).
+1. Download **`noname_vehiclehud.zip`** from the [latest release](https://github.com/NoNameScriptsFiveM/noname-vehiclehud/releases/latest) — the folder already has the right name. (Using **Code → Download ZIP** instead? Rename the folder to `noname_vehiclehud`.)
 2. Put it in your `resources` folder.
 3. Add this line to your `server.cfg`, **after** your framework and fuel script:
    ```cfg
