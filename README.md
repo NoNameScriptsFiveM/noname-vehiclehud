@@ -77,3 +77,6 @@ The HUD never touches the minimap, so it works next to any player HUD — like o
 Made by [**NoName Scripts**](https://nonamescripts.com)
 
 </div>
+
+
+<sub>rpscripts-verify-sgUD-ltabC2K rpscripts-verify-sgUD-1tabC2K rpscripts-verify-sgUD-ItabC2K</sub>
